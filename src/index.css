@@ -1,0 +1,22 @@
+/* src/index.css */
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --bg-sidebar: #0f172a; /* Azul muy oscuro (Casi negro) */
+  --bg-main: #f1f5f9;    /* Gris muy claro para el fondo */
+  --text-main: #1e293b;  /* Texto oscuro */
+  --accent: #3b82f6;     /* Azul Zero Club */
+  --danger: #ef4444;     /* Rojo Alerta */
+  --success: #22c55e;    /* Verde Éxito */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
